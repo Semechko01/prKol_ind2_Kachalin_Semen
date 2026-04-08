@@ -1,0 +1,16 @@
+C:\Users\305-8\Desktop\new_papka\prKol_ind2_Kachalin_Semen\bin\Debug\net5.0\prKol_ind2_Kachalin_Semen.exe
+C:\Users\305-8\Desktop\new_papka\prKol_ind2_Kachalin_Semen\bin\Debug\net5.0\prKol_ind2_Kachalin_Semen.deps.json
+C:\Users\305-8\Desktop\new_papka\prKol_ind2_Kachalin_Semen\bin\Debug\net5.0\prKol_ind2_Kachalin_Semen.runtimeconfig.json
+C:\Users\305-8\Desktop\new_papka\prKol_ind2_Kachalin_Semen\bin\Debug\net5.0\prKol_ind2_Kachalin_Semen.runtimeconfig.dev.json
+C:\Users\305-8\Desktop\new_papka\prKol_ind2_Kachalin_Semen\bin\Debug\net5.0\prKol_ind2_Kachalin_Semen.dll
+C:\Users\305-8\Desktop\new_papka\prKol_ind2_Kachalin_Semen\bin\Debug\net5.0\ref\prKol_ind2_Kachalin_Semen.dll
+C:\Users\305-8\Desktop\new_papka\prKol_ind2_Kachalin_Semen\bin\Debug\net5.0\prKol_ind2_Kachalin_Semen.pdb
+C:\Users\305-8\Desktop\new_papka\prKol_ind2_Kachalin_Semen\obj\Debug\net5.0\prKol_ind2_Kachalin_Semen.csproj.AssemblyReference.cache
+C:\Users\305-8\Desktop\new_papka\prKol_ind2_Kachalin_Semen\obj\Debug\net5.0\prKol_ind2_Kachalin_Semen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\305-8\Desktop\new_papka\prKol_ind2_Kachalin_Semen\obj\Debug\net5.0\prKol_ind2_Kachalin_Semen.AssemblyInfoInputs.cache
+C:\Users\305-8\Desktop\new_papka\prKol_ind2_Kachalin_Semen\obj\Debug\net5.0\prKol_ind2_Kachalin_Semen.AssemblyInfo.cs
+C:\Users\305-8\Desktop\new_papka\prKol_ind2_Kachalin_Semen\obj\Debug\net5.0\prKol_ind2_Kachalin_Semen.csproj.CoreCompileInputs.cache
+C:\Users\305-8\Desktop\new_papka\prKol_ind2_Kachalin_Semen\obj\Debug\net5.0\prKol_ind2_Kachalin_Semen.dll
+C:\Users\305-8\Desktop\new_papka\prKol_ind2_Kachalin_Semen\obj\Debug\net5.0\ref\prKol_ind2_Kachalin_Semen.dll
+C:\Users\305-8\Desktop\new_papka\prKol_ind2_Kachalin_Semen\obj\Debug\net5.0\prKol_ind2_Kachalin_Semen.pdb
+C:\Users\305-8\Desktop\new_papka\prKol_ind2_Kachalin_Semen\obj\Debug\net5.0\prKol_ind2_Kachalin_Semen.genruntimeconfig.cache
